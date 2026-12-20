@@ -1,6 +1,6 @@
 # Build stage. Both base images are pinned by digest, so a re-pushed tag can't
 # change what we build on; Renovate bumps the digests.
-FROM node:26-alpine@sha256:143494b1da2945f061539253adc65e4f1569ddf07da2d384c022c791a9d90a4a AS builder
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS builder
 
 WORKDIR /app
 
